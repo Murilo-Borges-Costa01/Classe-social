@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seu Nivel Social</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header class="header">
+      <div class="header-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M5 16L3 5l5.5 5L12 4l3.5 6L21 5l-2 11H5zm14 3c0 .6-.4 1-1 1H6c-.6 0-1-.4-1-1v-1h14v1z"/>
+        </svg>
+      </div>
+      <h1>Seu Nivel Social</h1>
+      <p>Descubra qual e o seu nivel na sociedade brasileira</p>
+    </header>
+
+    <!-- Form Card -->
+    <div class="card">
+      <div class="card-header">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+          <circle cx="9" cy="7" r="4"/>
+          <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+          <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+        </svg>
+        <h2>Informacoes Pessoais</h2>
+      </div>
+
+      <form class="perguntas">
+         <div class="form-group">
+          <label for="idade" class="form-label">Idade</label>
+    <input type="idade" class="form-control" id="idade"name="idade" aria-describedby="Idade">
+        </div>
+
+        <div class="form-group">
+          <label for="altura">Altura(cm)</label>
+            <input type="Altura" class="form-control" id="altura" name="altura" aria-describedby="altura">
+        </div>
+
+        <div class="form-group">
+          <label for="peso" class="form-label">Peso</label>
+    <input type="peso" class="form-control" id="peso" name="peso" aria-describedby="peso">
+        </div>
+
+         <div class="form-group">
+          <label for="genero">Gênero</label>
+          <div class="select-wrapper">
+            <select id="genero" name="genero">
+              <option value="">Selecione seu gênero</option>
+              <option value="Homem">Homem</option>
+              <option value="Mulher">Mulher</option>
+            </select>
+          </div>
+        </div>
+
+         <div class="form-group">
+          <label for="regiao">Região</label>
+          <div class="select-wrapper">
+            <select id="regiao" name="regiao">
+              <option value="">Selecione sua região</option>
+              <option value="Norte">Norte</option>
+              <option value="Sul">Sul</option>
+              <option value="Sudeste">Sudeste</option>
+              <option value="Nordeste">Nordeste</option>
+              <option value="Centro-Oeste">Centro-Oeste</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="renda">Sua renda mensal</label>
+          <div class="select-wrapper">
+            <select id="renda" name="renda">
+              <option value="">Selecione sua renda</option>
+              <option value="0">Não possuo renda</option>
+              <option value="1">Inferior á R$ 1.500</option>
+              <option value="2">R$ 1.500 - R$ 3.000</option>
+              <option value="3">R$ 3.000 - R$ 6.000</option>
+              <option value="4">R$ 6.000 - R$ 12.000</option>
+              <option value="5">Acima de R$ 12.000</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="escolaridade">Escolaridade</label>
+          <div class="select-wrapper">
+            <select id="escolaridade" name="escolaridade">
+              <option value="">Selecione sua escolaridade</option>
+              <option value="1">Fundamental incompleto</option>
+              <option value="2">Fundamental completo</option>
+              <option value="3">Medio completo</option>
+              <option value="4">Superior completo</option>
+              <option value="5">Pos-graduacao</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="investimento">Investimento em banco, corretora, etc</label>
+          <div class="select-wrapper">
+            <select id="investimento" name="investimento">
+              <option value="">Tem investimentos?</option>
+              <option value="Sim">Sim</option>
+              <option value="Não">Não</option>
+            </select>
+          </div>
+        </div>
+
+        <button type="button" class="btn-primary" onclick="calcularNivel()">
+          Descobrir meu nivel
+        </button>
+      </form>
+    </div>
+
+    <!-- Result Card -->
+    <div class="result-card">
+      <h3>Seu Resultado</h3>
+      <div class="resultado">--</div>
+      <p class="explicacao">Preencha o formulario acima para descobrir seu nivel social</p>
+      <span class="pronto">Aguardando dados</span>
+    </div>
+  </div>
+
+  
+  </script>
+  <script src="./script.js"></script>
+</body>
+</html>
